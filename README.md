@@ -1,7 +1,7 @@
 # tictactoe
 A simple TicTacToe game using factory functions and modules to practice privacy 
 
-LINK TO LIVE PAGE - https://dominicroemer.github.io/tictactoe
+LINK TO LIVE PAGE - https://dianaroemer.github.io/tictactoe
 
 
 ToDo:
